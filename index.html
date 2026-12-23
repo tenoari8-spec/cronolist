@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:title" content="Novark.Com"><meta property="og:description" content="Organização, consulta e história da TV brasileira.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Merriweather:wght@400;700;900&family=Nunito:wght@400;600;700;800&family=VT323&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--b1:#fff;--card:#f6f7f9;--cardb:#e3e6ec;--ink:#0b0d12;--mut:#5d6573;--bar:rgba(255,255,255,.92);--acc:#1a56db;--acc2:#1a56db;--accw:#eaf1ff;--ok:#0a7a4a;--okb:#e3f6ec;--wa:#8a5a00;--wab:#fff3d6;--ba:#b3261e;--bab:#fde8e6;--inp:#fff;--ov:rgba(10,13,20,.45);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light}
@@ -146,6 +146,64 @@ table.ibx{width:100%;border-collapse:collapse;font-size:13.5px;border:1px solid 
 .app{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:12px;line-height:1.25}
 .app i{display:grid;place-items:center;width:64px;height:64px;border-radius:16px}.app svg{width:34px;height:34px}
 .app[aria-disabled] {opacity:.5}[hidden]{display:none!important}
+body[data-app=urna]{--b1:#eef0f3;--card:#fff;--cardb:#cfd4dc;--ink:#10151f;--mut:#525b6b;--acc:#12366b;--acc2:#12366b;--accw:#e3eaf6;--bar:#fff;--inp:#fff;--mapf:#dde2ea;color-scheme:light;font-family:"IBM Plex Sans",sans-serif}
+body[data-app=trilhos]{--b1:#fff;--card:#f3f3f1;--cardb:#d6d6d1;--ink:#111;--mut:#595959;--acc:#0455a1;--acc2:#0455a1;--accw:#e2eefa;--bar:#fff;--inp:#fff;color-scheme:light;font-family:Barlow,sans-serif}
+body[data-app=esporte]{--b1:#07131a;--card:#10222c;--cardb:#203844;--ink:#f1f6f8;--mut:#93abb8;--acc:#ffd23f;--acc2:#ffd23f;--accw:#2b3320;--bar:#07131a;--inp:#10222c;--mapf:#203844;color-scheme:dark;font-family:Barlow,sans-serif}
+body[data-app=esporte] :is(.btn.p,.chips .on){color:#07131a}
+body[data-app] :is(h1,h2,h3){font-family:"Barlow Condensed",sans-serif;letter-spacing:0}
+body[data-app=urna] :is(h1,h2,h3){font-family:"IBM Plex Sans",sans-serif}
+body[data-app=urna] .card{border-radius:4px;border-top:4px solid var(--acc)}
+body[data-app=trilhos] .card{border-radius:0;border-width:0 0 0 8px;border-color:var(--acc)}
+body[data-app=esporte] .card{border-radius:4px}body[data-app=esporte] .sh h2{text-transform:uppercase}
+.gx{margin:14px -16px 0;padding:22px 16px;font:800 44px/1 "Barlow Condensed",sans-serif}.gx small{display:block;margin-top:6px;font:500 14px/1.3 Barlow,sans-serif}
+.gx-urna{background:#12366b;color:#fff;border-bottom:10px solid;border-image:linear-gradient(90deg,#fff 33%,#f08a24 33% 66%,#1f9d55 66%) 1}
+.gx-trilhos{background:#111;color:#fff;border-bottom:16px solid;border-image:linear-gradient(#0455a1 25%,#007e5e 25% 50%,#ee372f 50% 75%,#fed100 75%) 1}
+.gx-esporte{background:repeating-linear-gradient(90deg,#0d3b2a 0 48px,#104632 48px 96px);color:#fff}
+.est{position:relative;padding:11px 0 11px 34px}.est::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:8px;background:var(--acc)}
+.est::after{content:"";position:absolute;left:3px;top:13px;width:12px;height:12px;border:4px solid #111;border-radius:50%;background:#fff}.est.nova{font-weight:700}.est.nova::after{background:#fed100}
+.jg{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px;border-bottom:1px solid var(--cardb);background:var(--card)}.jg small{color:var(--mut)}.jg b{display:block}
+body[data-app=play]{--b1:#0b0a10;--card:#17151f;--cardb:#2a2736;--ink:#f5f3fa;--mut:#a39fb3;--acc:#8b5cf6;--acc2:#8b5cf6;--accw:#241a40;--bar:#0b0a10;--inp:#17151f;color-scheme:dark}
+.npl{font:600 22px Sora,sans-serif}.npl b{color:var(--acc);font-weight:800}
+.hero{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--card);color:#fff}.hero img,.hero>i{width:100%;height:100%;object-fit:cover}
+.hero div{position:absolute;inset:auto 0 0;padding:40px 14px 14px;background:linear-gradient(transparent,#000d)}.hero h2{margin:0 0 8px;font-size:20px}.hero .btn{display:inline-block}
+.fila{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}.pst{flex:0 0 160px;font-size:13px}.pst img,.pst i{display:grid;place-items:center;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--card);margin-bottom:6px;font-style:normal}
+.tela{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000;border-radius:10px}
+body[data-app=play] :is(.hd,.ft,.bn){display:none}
+body[data-app=play] :is(h1,h2,h3){font-family:Sora,sans-serif}
+.ptop{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;align-items:center;gap:18px;padding:14px 0;background:var(--b1);font-weight:600;font-size:14px}.ptop a{color:var(--mut)}.ptop a.on{color:var(--ink)}.ptop .npl{color:var(--ink);font-size:20px;letter-spacing:-.04em}.ptop .sair{margin-left:auto}
+body[data-app=play] .hero{aspect-ratio:auto;height:min(68vh,520px);margin:0 -16px;border-radius:0}.hero div p{margin:0 0 12px;max-width:52ch;font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}body[data-app=play] .hero div{padding:110px 16px 16px;background:linear-gradient(transparent,#0b0a10)}.hero .btn{margin-right:4px}
+.fila{scroll-snap-type:x proximity}.fila>a{scroll-snap-align:start}.pst small{display:block;color:var(--mut)}
+.pgm{position:relative;flex:0 0 130px;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:var(--card);color:#fff;font-weight:700}.pgm img,.pgm>i{width:100%;height:100%;object-fit:cover}.pgm span{position:absolute;inset:auto 0 0;padding:30px 8px 8px;background:linear-gradient(transparent,#000e)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}.grade.alta{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+body[data-app=praca]{--b1:#fbf7f6;--card:#fff;--cardb:#ead9d6;--ink:#1d1113;--mut:#6e585b;--acc:#c4122f;--acc2:#c4122f;--accw:#fff;--bar:#fbf7f6;--inp:#fff;--mapf:#ead9d6;color-scheme:light;font-family:Barlow,sans-serif}
+body[data-app=praca] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=praca] .card{border-radius:2px;border-left:6px solid var(--acc)}body[data-app=praca] :is(.btn.p,.chips .on){background:#c4122f;color:#fff}
+.gx-praca{background:linear-gradient(105deg,#c4122f 72%,#1d1113 72%);color:#fff;border-bottom:8px solid #ffc400}
+body[data-app=estadual]{--b1:#eef6f4;--card:#fff;--cardb:#c5ded8;--ink:#0a2b2a;--mut:#47696a;--acc:#00736b;--acc2:#00736b;--accw:#fff;--bar:#eef6f4;--inp:#fff;--mapf:#c5ded8;color-scheme:light;font-family:Barlow,sans-serif}
+body[data-app=estadual] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=estadual] .card{border-radius:18px}body[data-app=estadual] :is(.btn.p,.chips .on){background:#00736b;color:#fff}
+.gx-estadual{background:radial-gradient(circle at 85% 50%,#0fa89c 0 70px,#00736b 72px);color:#fff}
+body[data-app=pede]{--b1:#fffbea;--card:#fff;--cardb:#f0e2a6;--ink:#1b1a14;--mut:#6b6650;--acc:#ffd100;--acc2:#ffd100;--accw:#fff;--bar:#fffbea;--inp:#fff;--mapf:#f0e2a6;color-scheme:light;font-family:Nunito,sans-serif}
+body[data-app=pede] :is(h1,h2,h3){font-family:Nunito,sans-serif}body[data-app=pede] .card{border-radius:22px;box-shadow:0 6px 18px #0000000f}body[data-app=pede] :is(.btn.p,.chips .on){background:#ffd100;color:#1b1a14}
+.gx-pede{background:#ffd100;color:#1b1a14;border-radius:0 0 32px 32px}
+body[data-app=prog]{--b1:#0f1030;--card:#1b1d4a;--cardb:#2f3270;--ink:#f4f4ff;--mut:#a9acd8;--acc:#5ce1e6;--acc2:#5ce1e6;--accw:#1b1d4a;--bar:#0f1030;--inp:#1b1d4a;--mapf:#2f3270;color-scheme:dark;font-family:Barlow,sans-serif}
+body[data-app=prog] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=prog] .card{border-radius:6px}body[data-app=prog] :is(.btn.p,.chips .on){background:#5ce1e6;color:#0f1030}
+.gx-prog{background:#0f1030;color:#fff;border-bottom:12px solid;border-image:linear-gradient(90deg,#eee 14%,#ee0 14% 28%,#0dd 28% 42%,#0c0 42% 56%,#d0d 56% 70%,#d00 70% 85%,#00d 85%) 1}
+body[data-app=haja]{--b1:#17110d;--card:#241a12;--cardb:#4a3522;--ink:#ffe9c7;--mut:#bfa17c;--acc:#ffb000;--acc2:#ffb000;--accw:#241a12;--bar:#17110d;--inp:#241a12;--mapf:#4a3522;color-scheme:dark;font-family:Barlow,sans-serif}
+body[data-app=haja] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=haja] .card{border-radius:12px;border-width:2px}body[data-app=haja] :is(.btn.p,.chips .on){background:#ffb000;color:#17110d}
+.gx-haja{background:repeating-linear-gradient(0deg,#000 0 3px,#1f160e 3px 6px);color:#ffb000;font-family:VT323,monospace;font-size:58px}
+body[data-app=news]{--b1:#fff;--card:#fff;--cardb:#ddd;--ink:#111;--mut:#555;--acc:#b00020;--acc2:#b00020;--accw:#fff;--bar:#fff;--inp:#fff;--mapf:#ddd;color-scheme:light;font-family:Merriweather,sans-serif}
+body[data-app=news] :is(h1,h2,h3){font-family:Merriweather,sans-serif}body[data-app=news] .card{border-width:0 0 1px;border-radius:0;padding-inline:0}body[data-app=news] :is(.btn.p,.chips .on){background:#b00020;color:#fff}
+.gx-news{border-top:6px solid #111;border-bottom:3px double #111;text-align:center;font-family:Merriweather,serif}
+body[data-app=cesp]{--b1:#f3f5ef;--card:#fff;--cardb:#d8ddcf;--ink:#111a0d;--mut:#566049;--acc:#e8590c;--acc2:#e8590c;--accw:#fff;--bar:#f3f5ef;--inp:#fff;--mapf:#d8ddcf;color-scheme:light;font-family:Barlow,sans-serif}
+body[data-app=cesp] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=cesp] .card{border-radius:0;border-bottom:4px solid #111a0d}body[data-app=cesp] :is(.btn.p,.chips .on){background:#e8590c;color:#fff}
+.gx-cesp{background:#111a0d;color:#c6f135;font-style:italic;text-transform:uppercase;border-bottom:8px solid #e8590c}
+body[data-app=snc]{--b1:#061a40;--card:#0c2860;--cardb:#214a94;--ink:#f2f6ff;--mut:#a6bbe6;--acc:#39a0ff;--acc2:#39a0ff;--accw:#0c2860;--bar:#061a40;--inp:#0c2860;--mapf:#214a94;color-scheme:dark;font-family:Barlow,sans-serif}
+body[data-app=snc] :is(h1,h2,h3){font-family:Barlow,sans-serif}body[data-app=snc] .card{border-radius:14px}body[data-app=snc] :is(.btn.p,.chips .on){background:#39a0ff;color:#061a40}
+.gx-snc{background:linear-gradient(120deg,#0a3d91,#061a40 60%,#0f8a5f);color:#fff}
+body[data-app=gtv]{--b1:#160b2e;--card:#241347;--cardb:#43277a;--ink:#f7f2ff;--mut:#b7a5da;--acc:#ff7a1a;--acc2:#ff7a1a;--accw:#241347;--bar:#160b2e;--inp:#241347;--mapf:#43277a;color-scheme:dark;font-family:Nunito,sans-serif}
+body[data-app=gtv] :is(h1,h2,h3){font-family:Nunito,sans-serif}body[data-app=gtv] .card{border-radius:16px}body[data-app=gtv] :is(.btn.p,.chips .on){background:#ff7a1a;color:#160b2e}
+.gx-gtv{background:linear-gradient(100deg,#3b0f8c,#b3167a 65%,#ff7a1a);color:#fff}
+body[data-app=wiki]{--b1:#f8f9fa;--card:#fff;--cardb:#c8ccd1;--ink:#202122;--mut:#54595d;--acc:#36507a;--acc2:#36507a;--accw:#fff;--bar:#f8f9fa;--inp:#fff;--mapf:#c8ccd1;color-scheme:light;font-family:Merriweather,sans-serif}
+body[data-app=wiki] :is(h1,h2,h3){font-family:Merriweather,sans-serif}body[data-app=wiki] .card{border-radius:2px}body[data-app=wiki] :is(.btn.p,.chips .on){background:#36507a;color:#fff}
 </style>
 </head>
 <body>
@@ -155,7 +213,7 @@ table.ibx{width:100%;border-collapse:collapse;font-size:13.5px;border:1px solid 
 <script>
 const $=s=>document.querySelector(s);
 const CLAUDE=!!(window.claude&&claude.use);
-const BUILD="2026-12-22-b";
+const BUILD="2026-12-23-c";
 const rows=(s,f)=>s.trim().split("\n").map(l=>f(l.split("|")));
 const IC={home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',pin:'<path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/>',cal:'<path d="M7 3v4M17 3v4M4 9h16M5 5h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>',dots:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',star:'<path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7z"/>',tv:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 3l4 4 4-4"/>',play:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>',x:'<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',l:'<path d="M15 6l-6 6 6 6"/>',r:'<path d="M9 6l6 6-6 6"/>',arr:'<path d="M5 12h14M13 6l6 6-6 6"/>',flag:'<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>'};
 const ic=(n,s=20)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
@@ -222,7 +280,7 @@ const sc=(id,d)=>{const r=$("#"+id);r.scrollBy({left:d*r.clientWidth*.8,behavior
 const car=(id,items)=>!items?`<div class="empty">${EMP()}</div>`:`<div class="car"><button class="ar l" aria-label="Anterior" data-do="sc" data-arg="${id}" data-arg2="-1">${ic("l")}</button><div class="row" id="${id}">${items}</div><button class="ar r" aria-label="Próximo" data-do="sc" data-arg="${id}" data-arg2="1">${ic("r")}</button></div>`;
 const sec=(t,i,href,items,id)=>`<div class="sh"><h2>${ic(i,22)}${t}</h2><a class="va" href="#${href}">Ver todas ${ic("arr",14)}</a></div>${car(id,items)}`;
 const tabs=(a,c)=>`<nav class="${c}" aria-label="Principal">${TABS.map(([h,t,i])=>`<a href="#${h}" class="${h===a?"on":""}">${ic(i,c==="bn"?24:18)}<span>${t}</span></a>`).join("")}</nav>`;
-const page=(a,body,i)=>`<header class="hd"><div class="wrap hr"><a class="logo" href="#inicio" aria-label="Novark.Com"><b class="wm">Novark<i>.Com</i></b></a><a class="wbtn" href="#cronopedia">Cronopedia</a><span class="hsp"></span>${tabs(a,"dn")}<span class="acts"><a class="ib" href="#busca" aria-label="Pesquisar">${ic("search")}</a><a class="ib" href="#mais" aria-label="Menu">${ic("menu")}</a></span></div></header><main class="wrap">${i?`<div class="sub"><a class="ib" href="#${i.back}" aria-label="Voltar">${ic("l",22)}</a><div><h1>${i.t}</h1><p class="cr">${i.cr.map(([l,h])=>h?`<a href="#${h}">${l}</a>`:l).join(" › ")}</p></div></div>`:""}${body}<footer class="ft"><b class="wm">Novark<i>.Com</i></b><nav class="fn"><a href="#inicio">Início</a><a href="#pracas">Praças</a><a href="#esportes">Esportes</a><a href="#novark">Área Novark</a><a href="#cronopedia">Cronopedia</a><a href="#pede">Pede Aqui</a><a href="#plus">Cronolist +</a><a href="#cronologias">Cronologias</a></nav><small>© ${new Date().getFullYear()} Cronolist · Um site NovarkPlus · versão ${BUILD}</small></footer></main>${tabs(a,"bn")}`;
+const page=(a,body,i)=>`<header class="hd"><div class="wrap hr"><a class="logo" href="#inicio" aria-label="Novark.Com"><b class="wm">Novark<i>.Com</i></b></a><a class="wbtn" href="#cronopedia">Cronopedia</a><span class="hsp"></span>${tabs(a,"dn")}<span class="acts"><a class="ib" href="#busca" aria-label="Pesquisar">${ic("search")}</a><a class="ib" href="#mais" aria-label="Menu">${ic("menu")}</a></span></div></header><main class="wrap">${i?`<div class="sub"><a class="ib" href="#${i.back}" aria-label="Voltar">${ic("l",22)}</a><div><h1>${i.t}</h1><p class="cr">${i.cr.map(([l,h])=>h?`<a href="#${h}">${l}</a>`:l).join(" › ")}</p></div></div>`:""}${body}<footer class="ft"><b class="wm">Novark<i>.Com</i></b><nav class="fn"><a href="#inicio">Início</a><a href="#pracas">Praças</a><a href="#esportes">Esportes</a><a href="#novark">Área Novark</a><a href="#cronopedia">Cronopedia</a><a href="#pede">Pede Aqui</a><a href="#cronologias">Cronologias</a></nav><small>© ${new Date().getFullYear()} Cronolist · Um site NovarkPlus · versão ${BUILD}</small></footer></main>${tabs(a,"bn")}`;
 const ina=(t,back,cr)=>({t,back,cr:[["Início","inicio"],...cr]});
 
 function vCronolist(){const all=CR.length,ok=CR.filter(c=>c.di==="Atualizado").length,p=all?Math.round(ok/all*100):0,h=HM();
@@ -232,7 +290,6 @@ function vCronolist(){const all=CR.length,ok=CR.filter(c=>c.di==="Atualizado").l
  <div class="sh"><h2>${ic("star",22)}TOP 10 <small>· Mais cronologias e % atualizada</small></h2><a class="va" href="#lista-aberta">Acessar todas ${ic("arr",14)}</a></div>${car("t10",top.map((x,i)=>sq(x.e,i+1,x.n+" · "+x.p+"%")).join(""))}
  <a class="cta" href="#cronologias">${ic("cal",28)}<div>ACESSAR TODAS AS CRONOLOGIAS<small>Pesquisa, filtros, status e datas</small></div></a>
  <a class="card" href="#pede" style="display:flex;align-items:center;gap:12px;margin-top:14px"><div style="flex:1"><b style="font:700 17px Sora,sans-serif">Pede Aqui</b><p class="mut" style="margin:2px 0 0">Cronologias pedidas ao canal · ${PED.length} pedido${PED.length!==1?"s":""} · ${PED.filter(x=>x.st==="Realizado").length} realizado${PED.filter(x=>x.st==="Realizado").length!==1?"s":""}</p></div>${ic("arr",18)}</a>
- <div class="sh"><h2>Cronolist +</h2><a class="va" href="#plus">Ver tudo ${ic("arr",14)}</a></div><div class="lst c3">${PLUS.map(([h,t,d])=>`<a class="card" href="#${h}"><h3>${t}</h3><p>${d}</p></a>`).join("")}</div>
  <div class="sh big"><h2>Geral</h2></div>
  ${sec("TV Aberta","tv","lista-aberta",by("a"),"ca")}${sec("TV Fechada","tv","lista-fechada",by("f"),"cf")}${sec("Streaming","play","lista-streaming",by("s"),"cs")}${sec("Extintos","x","lista-extintos",by("x"),"cx")}
  <div class="sh"><h2>${ic("pin",22)}Regionais</h2></div>${car("cr",Object.keys(REG).map(sqR).join(""))}
@@ -277,7 +334,7 @@ function vEsportes0(){return page("esportes",`<div class="eg">${MOD.map(m=>{cons
 function vMod(id){const m=MOD.find(x=>x.id===id);if(!m)return vEsportes();const cs=COMP.filter(c=>c.m===id),cl=["Municipal","Estadual","Regional","Nacional","Continental","Mundial"].filter(k=>cs.some(c=>c.cl.includes(k))),k=cl.includes(ST.cat)?ST.cat:"",l=cs.filter(c=>!k||c.cl.includes(k));
  return page("esportes",`${cl.length?`<div class="chips"><button class="${k?"":"on"}" data-do="set" data-arg="cat" data-arg2="">Todas</button>${cl.map(c=>`<button class="${k===c?"on":""}" data-do="set" data-arg="cat" data-arg2="${c}">${c}</button>`).join("")}</div>`:""}${l.length?`<div class="lst c2">${l.map(c=>`<a class="card" href="#comp-${c.id}"><h3>${c.nome}</h3>${c.cl.map(x=>`<span class="chip">${x}</span>`).join("")}<p>${c.pais||""}</p></a>`).join("")}</div>`:`<p class="mut c mt">Nenhuma competição cadastrada nesta modalidade.</p>`}`,{t:m.nome,back:"esportes",cr:[["Início","inicio"],["Esportes","esportes"],[m.nome,null]]})}
 function calGo(d){ST.cal.m=new Date(ST.cal.m.getFullYear(),ST.cal.m.getMonth()+d,1);draw(1)}
-function vMais(){return page("mais",`${ADM?`<a class="card" href="#admin" style="margin-top:14px"><h3 style="margin:0 0 4px">Painel administrativo</h3><p class="mut" style="margin:0">Cadastrar emissoras, logos, cronologias, praças, esportes e programação.</p></a>`:""}<div class="lst c2"><a class="card" href="#cronopedia"><h3>Cronopedia</h3><p>A enciclopédia da TV brasileira e o INPI Fictício.</p></a><a class="card" href="#pede"><h3>Pede Aqui</h3><p>Cronologias pedidas ao canal.</p></a><a class="card" href="#plus"><h3>Cronolist +</h3><p>Mídia, eleições, trens, inéditos, partidos e estaduais.</p></a><a class="card" href="#cronologias"><h3>Todas as cronologias</h3><p>Pesquisa, filtros e status.</p></a></div>
+function vMais(){return page("mais",`${ADM?`<a class="card" href="#admin" style="margin-top:14px"><h3 style="margin:0 0 4px">Painel administrativo</h3><p class="mut" style="margin:0">Cadastrar emissoras, logos, cronologias, praças, esportes e programação.</p></a>`:""}<div class="lst c2"><a class="card" href="#cronopedia"><h3>Cronopedia</h3><p>A enciclopédia da TV brasileira e o INPI Fictício.</p></a><a class="card" href="#pede"><h3>Pede Aqui</h3><p>Cronologias pedidas ao canal.</p></a><a class="card" href="#cronologias"><h3>Todas as cronologias</h3><p>Pesquisa, filtros e status.</p></a></div>
  <div class="sh"><h2>Aparência</h2></div><div class="chips">${[["auto","Automático"],["light","Claro"],["dark","Escuro"]].map(([v,t])=>`<button class="${ST.th===v?"on":""}" data-do="theme" data-arg="${v}">${t}</button>`).join("")}</div>
  <div class="card mt"><h3 style="margin:0 0 6px">Sobre este protótipo</h3><p class="mut" style="margin:0">${CLAUDE?"Os dados ficam salvos no banco desta página. Só quem tem permissão de edição cadastra e altera registros. O TOP 10 conta os acessos de quem tem permissão de contribuir."+(DBH||LOAD?"":" Banco de dados indisponível nesta visualização."):"Os dados e as imagens ficam salvos no repositório do site. Só o administrador cadastra e altera registros. O TOP 10 conta os acessos feitos neste aparelho."}</p></div>`,{t:"Mais",back:"inicio",cr:[["Início","inicio"],["Mais",null]]})}
 function setTh(v){ST.th=v;try{localStorage.setItem("cl_th",v)}catch(e){}v==="auto"?document.documentElement.removeAttribute("data-theme"):document.documentElement.dataset.theme=v;draw(1)}
@@ -424,7 +481,7 @@ const BRP={"RR":"M327 3 323 13 307 18 307 24 305 26 278 28 266 37 251 35 235 24 
 const RB=us=>{let a=1e9,b=1e9,c=0,e=0;us.forEach(u=>{const q=BRB[u];a=Math.min(a,q[0]);b=Math.min(b,q[1]);c=Math.max(c,q[2]);e=Math.max(e,q[3])});return [a-8,b-8,c-a+16,e-b+16]};
 const sqR=r=>{const us=REG[r].split(" "),v=RB(us);return `<a class="sq reg" href="#regiao-${r}"><svg class="rsv" viewBox="${v.join(" ")}" aria-hidden="true">${us.map(u=>`<path d="${BRP[u]}"/>`).join("")}</svg><span>${r}</span></a>`};
 const regMap=r=>{const us=REG[r].split(" "),v=RB(us),k=Math.min(1,v[2]/600);return `<svg class="bmap" viewBox="${v.join(" ")}" role="group" aria-label="Mapa da região ${r}">${us.map(u=>`<a href="#estado-${u}"><path class="act" d="${BRP[u]}" style="fill:var(--acc)"><title>${UFS[u]}</title></path></a>`).join("")}${us.map(u=>{const[x,y,q]=BRL[u],fs=Math.min(30,Math.max(12,q*.8))*Math.max(.55,k);return `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" style="font:700 ${fs}px Inter,sans-serif;fill:#fff">${u}</text>`}).join("")}</svg>`};
-const pg3=(t,body)=>page("inicio",body,ina(t,"plus",[[t,null]]));
+const pg3=(t,body)=>page("inicio",body,ina(t,"inicio",[[t,null]]));
 const mY=(a,m)=>(m?String(m).padStart(2,"0")+"/":"")+a;
 const durTxt=(a,m,fa)=>{const n=new Date(),y2=fa?+fa:n.getFullYear(),m2=fa?12:n.getMonth()+1;let t=(y2-(+a))*12+(m2-(+m||1));if(t<0)t=0;const y=Math.floor(t/12),mm=t%12;return (y?y+(y>1?" anos":" ano"):"")+(y&&mm?" e ":"")+(mm?mm+(mm>1?" meses":" mês"):"")||"menos de 1 mês"};
 const sndList=l=>l.length?`<div class="lst c2">${l.map(s=>`<div class="card"><b>${s.modelo}</b> ${s.ano?`<span class="chip">${s.ano}</span>`:""}<p>${[linNome(s.lin),opNome(s.oper)].filter(Boolean).join(" · ")}</p>${s.desc?`<p>${s.desc}</p>`:""}${s.audio?media(s.audio):`<p class="mut">Sem áudio.</p>`}</div>`).join("")}</div>`:`<p class="mut">Nenhum efeito sonoro cadastrado.</p>`;
@@ -781,8 +838,8 @@ function admNovark(){const t=["h","f","i","c"].includes(ST.apg)?ST.apg:"h",sel=S
  const head=chs("apg",[["h","Horários"],["f","Faixas"],["i","Informações"],["c","Canais"]],t);
  if(t==="h")return head+`<div class="g2 mt">${calGrid()}<div>${sel?`<div class="sh" style="margin-top:0"><h2 style="text-transform:capitalize;font-size:15px">${longD(sel)}</h2><button class="btn p sm" data-do="new" data-arg="AG" data-p="d:${sel}">+ Horário</button></div>${agDia(sel).map(i=>rowAG(i,1)).join("")||`<div class="empty">Nenhum horário nesta data.</div>`}`:`<div class="empty">Toque em uma data para adicionar horários.</div>`}</div></div>`;
  return head+listBlock({f:"FX",i:"INF",c:"NVC"}[t])}
-const R={inicio:vHome,lista:vLista,emissora:b=>vEmissora(+b),regiao:vRegiao,estado:vEstado,pais:b=>vPais(+b),cronologias:vCron,pracas:vPracas,prem:b=>vPrem(+b),pf:b=>vPf(+b),jn:b=>vJn(+b),esportes:vEsportes,mod:b=>vMod(+b),comp:b=>vComp(+b),programacao:()=>vNovark(),novark:b=>b?vNovarkCanal(b):vNovark(),mais:vMais,entrar:vAdmin,admin:vAdmin,pede:vPede,plus:vPlus,midia:vMidia,eleicoes:vEleicoes,evpartidos:()=>{ST.el.t="pt";return vEleicoes()},pnum:b=>vPnum(b),trens:vTrens,linha:b=>vLinha(+b),oper:b=>vOper(+b),futebol:vFut,estaduais:vEstaduais,busca:vBusca,cronopedia:vCronopedia,wikibusca:vCronopedia,wiki:b=>vWikiArt(+b),wikicat:b=>b?vWikiCat(b):vWikiCats(),wikihist:b=>vWikiHist(+b),wikirev:b=>vWikiRev(+b),wikinovo:vWikiNovo,wikialeatorio:vWikiRand,inpi:vInpi,marca:b=>vMarca(+b)};
-const NPLAY=""; // cole aqui o endereço do Novark Play
+const R={inicio:vHome,lista:vLista,emissora:b=>vEmissora(+b),regiao:vRegiao,estado:vEstado,pais:b=>vPais(+b),cronologias:vCron,pracas:vPracas,prem:b=>vPrem(+b),pf:b=>vPf(+b),jn:b=>vJn(+b),esportes:vEsportes,mod:b=>vMod(+b),comp:b=>vComp(+b),programacao:()=>vNovark(),novark:b=>b?vNovarkCanal(b):vNovark(),mais:vMais,entrar:vAdmin,admin:vAdmin,pede:vPede,plus:()=>vHome(),midia:vMidia,eleicoes:vEleicoes,evpartidos:()=>{ST.el.t="pt";return vEleicoes()},pnum:b=>vPnum(b),trens:vTrens,linha:b=>vLinha(+b),oper:b=>vOper(+b),futebol:vFut,estaduais:vEstaduais,busca:vBusca,cronopedia:vCronopedia,wikibusca:vCronopedia,wiki:b=>vWikiArt(+b),wikicat:b=>b?vWikiCat(b):vWikiCats(),wikihist:b=>vWikiHist(+b),wikirev:b=>vWikiRev(+b),wikinovo:vWikiNovo,wikialeatorio:vWikiRand,inpi:vInpi,marca:b=>vMarca(+b)};
+const NPLAY="#play";
 const AMI=[],VIN=[],MOV=[];Object.assign(ARR,{AMI,VIN,MOV});Object.assign(COLS,{AMI:"amistosos",VIN:"vinhetas",MOV:"vinheta_mov"});
 Object.assign(SCH,{AMI:["Amistoso",[["d","Data","date"],["a","Time 1","text"],["b","Time 2","text"],["placar","Placar","text"],["ee","Emissora","sel",eeOpt]],x=>x.a+" x "+x.b],
 VIN:["Vinheta",[["prog","Programa","text"],["nome","Nome da vinheta","text"],["ini","Início (AAAA ou AAAA-MM-DD)","text"],["fim","Fim (vazio = no ar)","text"]],x=>x.prog+" · "+x.nome],
@@ -803,13 +860,64 @@ const APPS=[
 ["Pede Aqui","#pede","#a16207",'<path d="M4 4h16v13H9l-5 4zM12 7v7M8.500 10.500h7"/>'],
 ["Programação","#programacao","#7c3aed",'<path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/>'],
 ["Haja Tempo","#hajatempo","#9d174d",'<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/>'],
+["Cronopedia","#cronopedia","#475569",'<path d="M4 4h6a2 2 0 012 2v14a2 2 0 00-2-2H4zM20 4h-6a2 2 0 00-2 2v14a2 2 0 012-2h6z"/>'],
+["ComNews","#comnews","#b91c1c",'<path d="M4 5h16v14H4zM7 9h10M7 13h5M7 16h5M15 13h2v3h-2z"/>'],
+["ComEsporte","#comesporte","#166534",'<path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 8l4 3-1.500 5h-5L8 11zM12 3v5M16 11l4.500-1M14.500 16l2.500 3.500M9.500 16L7 19.500M8 11l-4.500-1"/>'],
+["SNC","#snc","#1d4ed8",'<path d="M12 11v10M8 21h8M8.500 14.500a5 5 0 010-7M15.500 7.500a5 5 0 010 7M5.500 17a9 9 0 010-12M18.500 5a9 9 0 010 12"/>'],
+["Grand TV","#grandtv","#6d28d9",'<path d="M3 7h18v13H3zM8 3l4 4 4-4"/>'],
 ["Novark Play",NPLAY,"#111827",'<path d="M8 5l11 7-11 7z"/>']];
 function vHome(){ST.bq="";const icons=APPS.map(([t,h,c,p])=>`<a class="app" ${h?`href="${h}"`:`aria-disabled="true"`}><i style="background:${c}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg></i><span>${t}</span></a>`).join("");
  return page("inicio",`<input class="psq" type="search" aria-label="Pesquisar no Novark.Com" placeholder="Pesquisar no Novark.Com" data-in="hq"><div id="apps" class="apps">${icons}</div><div id="rb" hidden></div>`)}
 INP.hq=el=>{ST.bq=el.value;const on=!!el.value.trim();$("#apps").hidden=on;$("#rb").hidden=!on;drawBusca()};
+const NOT=[],SNCI=[],GTP=[],GTC=[];Object.assign(ARR,{NOT,SNCI,GTP,GTC});Object.assign(COLS,{NOT:"noticias",SNCI:"snc",GTP:"grandtv_pacotes",GTC:"grandtv_canais"});
+const SNCE=["Nova Terra AC","Nova Terra AM","Nova Terra AP","Nova Terra PA","Nova Terra RO","Nova Terra RR","Nova Terra TO","TV Geração PE"];
+Object.assign(SCH,{NOT:["Notícia",[["tipo","App","sel",()=>[["n","ComNews"],["e","ComEsporte"]]],["titulo","Título","text"],["d","Data","date"],["texto","Texto","area"],["logo","Imagem","img"]],x=>x.titulo],
+SNCI:["Emissora SNC",[["est","Emissora","sel",()=>SNCE.map(n=>[slug(n),n])],["canal","Número do canal","text"],["desc","Sobre a emissora e programação","area"],["logo","Logotipo","img"]],x=>x.est],
+GTP:["Pacote Grand TV",[["nome","Nome do pacote","text"],["preco","Preço","text"],["desc","O que inclui","area"]],x=>x.nome],
+GTC:["Canal Grand TV",[["num","Número","text"],["nome","Canal","text"],["pac","Pacotes em que está","text"],["logo","Logotipo","img"]],x=>x.nome]});
+Object.assign(REQ,{NOT:["tipo","titulo","d"],SNCI:["est"],GTP:["nome"],GTC:["num","nome"]});
+const pic=(x,w)=>x.logo?`<img src="${ab(x.logo)}" alt="" style="max-width:${w};border-radius:10px;display:block">`:"";
+const nada=t=>`<p class="mut">${t}</p>`;
+function vNews(t,nome){const l=NOT.filter(x=>x.tipo===t).sort((a,b)=>String(b.d).localeCompare(String(a.d))||b.id-a.id);
+ return app(nome,head(t==="e"?"Esporte e FFI":"Notícias",ADM?add("NOT","+ Notícia","tipo:"+t):"")+(l.map(x=>`<article class="card" style="margin-bottom:10px">${pic(x,"100%")}<h3>${x.titulo}</h3><p class="mut">${shortD(x.d)}</p><p style="white-space:pre-line">${x.texto||""}</p>${ADM?adm("NOT",x.id):""}</article>`).join("")||nada("Nenhuma notícia publicada.")))}
+function vSnc(k){const n=SNCE.find(x=>slug(x)===k),of=e=>SNCI.find(x=>x.est===e)||{};
+ if(!n)return app("SNC",head("Sistema Novark de Comunicação")+`<div class="apps">${SNCE.map(e=>{const x=of(slug(e));return `<a class="app" href="#snc-${slug(e)}">${x.logo?pic(x,"64px"):`<i style="background:#1d4ed8;color:#fff;font-weight:800;font-style:normal">${e.slice(-2)}</i>`}<span>${e}</span></a>`}).join("")}</div>`);
+ const x=of(k);return page("inicio",`<div class="card mt">${pic(x,"120px")}<h3>${n}</h3>${x.canal?`<p>Canal ${x.canal}</p>`:""}<p style="white-space:pre-line">${x.desc||"Sem informações cadastradas."}</p>${ADM?(x.id?adm("SNCI",x.id):add("SNCI","+ Informações","est:"+k)):""}</div>`,ina(n,"snc",[["SNC","snc"],[n,null]]))}
+function vGtv(){const cs=[...GTC].sort((a,b)=>parseFloat(a.num)-parseFloat(b.num));
+ return app("Grand TV",head("Pacotes",ADM?add("GTP","+ Pacote"):"")+(GTP.map(x=>`<div class="card" style="margin-bottom:8px"><h3>${x.nome}</h3>${x.preco?`<b>${x.preco}</b>`:""}<p style="white-space:pre-line">${x.desc||""}</p>${ADM?adm("GTP",x.id):""}</div>`).join("")||nada("Nenhum pacote cadastrado."))
+ +head("Guia de canais",ADM?add("GTC","+ Canal"):"")+(cs.map(x=>`<div class="card al" style="margin-bottom:8px"><b>${x.num}</b>${pic(x,"48px")}<div style="flex:1">${x.nome}<p class="mut" style="margin:0">${x.pac||""}</p></div>${ADM?adm("GTC",x.id):""}</div>`).join("")||nada("Nenhum canal cadastrado.")))}
+Object.assign(R,{comnews:()=>vNews("n","ComNews"),comesporte:()=>vNews("e","ComEsporte"),snc:vSnc,grandtv:vGtv});
+const VID=[];Object.assign(ARR,{VID});Object.assign(COLS,{VID:"play_videos"});
+Object.assign(SCH,{VID:["Vídeo (Novark Play)",[["titulo","Título","text"],["serie","Programa ou categoria","text"],["url","Link do vídeo (https)","text"],["desc","Descrição","area"],["logo","Capa (opcional no YouTube)","img"]],x=>x.titulo]});
+Object.assign(REQ,{VID:["titulo","url"]});
+const cru=v=>String(v||"").replace(/&#(\d+);/g,(m,n)=>String.fromCharCode(n)),attr=v=>v.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const ytId=u=>(cru(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/))([\w-]{11})/)||[])[1];
+function tocador(v){const u=cru(v.url).trim(),y=ytId(v.url),vm=(u.match(/vimeo\.com\/(\d+)/)||[])[1];
+ if(!/^https:\/\//i.test(u))return `<p class="mut">Este vídeo está sem um link https válido.</p>`;
+ if(/\.(mp4|webm|m3u8)(\?|$)/i.test(u))return `<video class="tela" src="${attr(u)}" controls autoplay playsinline></video>`;
+ const src=y?`https://www.youtube-nocookie.com/embed/${y}?rel=0&playsinline=1&autoplay=1&color=white&iv_load_policy=3`:vm?`https://player.vimeo.com/video/${vm}?title=0&byline=0&portrait=0&autoplay=1`:u;
+ return `<iframe class="tela" src="${attr(src)}" title="${v.titulo}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"${y||vm?"":' sandbox="allow-scripts allow-same-origin allow-presentation"'}></iframe>`}
+const capa=v=>{const src=v.logo?ab(v.logo):ytId(v.url)?`https://i.ytimg.com/vi/${ytId(v.url)}/hqdefault.jpg`:"";return src?`<img src="${src}" alt="" loading="lazy">`:`<i>▶</i>`};
+const poster=v=>`<a class="pst" href="#ver-${v.id}">${capa(v)}<span>${v.titulo}</span><small>${cat(v)}</small></a>`;
+const cat=v=>v.serie||"Outros";
+const novos=()=>[...VID].sort((a,b)=>b.id-a.id);
+const progs=()=>[...new Set(novos().map(cat))];
+const progCard=c=>{const v=novos().find(x=>cat(x)===c);return `<a class="pgm" href="#prog-${slug(c)}">${capa(v)}<span>${c}</span></a>`};
+const fila=(t,h,link)=>h?`<div class="sh"><h2>${t}</h2>${link?`<a class="va" href="${link}">Ver tudo</a>`:""}</div><div class="fila">${h}</div>`:"";
+const vistos=()=>{try{return JSON.parse(localStorage.getItem("np_vistos")||"[]")}catch(e){return[]}};
+const tela=(aba,body)=>page("inicio",`<nav class="ptop"><a class="npl" href="#play">novark<b>play</b></a>${[["play","Início"],["prog","Programas"]].map(([h,t])=>`<a href="#${h}"${aba===h?' class="on"':""}>${t}</a>`).join("")}<a class="sair" href="#inicio">Sair</a></nav>${ADM?add("VID","+ Vídeo"):""}${body}`);
+function vPlay(){const l=novos(),d=l[0];if(!d)return tela("play",nada("Nenhum vídeo publicado ainda."));
+ return tela("play",`<div class="hero">${capa(d)}<div><small>${cat(d)}</small><h2>${d.titulo}</h2><p>${d.desc||""}</p><a class="btn p" href="#ver-${d.id}">▶ Assistir</a> <a class="btn" href="#prog-${slug(cat(d))}">Mais episódios</a></div></div>`
+ +fila("Continuar assistindo",vistos().map(i=>l.find(v=>v.id===i)).filter(Boolean).map(poster).join(""))+fila("Novidades",l.slice(0,12).map(poster).join(""))+fila("Programas",progs().map(progCard).join(""),"#prog")
+ +progs().map(c=>fila(c,l.filter(v=>cat(v)===c).slice(0,12).map(poster).join(""),"#prog-"+slug(c))).join(""))}
+function vProg(k){const c=progs().find(x=>slug(x)===k);
+ return tela("prog",c?`<h2>${c}</h2><div class="grade">${novos().filter(v=>cat(v)===c).map(poster).join("")}</div>`:`<h2>Programas</h2><div class="grade alta">${progs().map(progCard).join("")||nada("Nenhum programa ainda.")}</div>`)}
+function vVer(id){const v=VID.find(x=>x.id===id);if(!v)return vPlay();try{localStorage.setItem("np_vistos",JSON.stringify([id,...vistos().filter(i=>i!==id)].slice(0,10)))}catch(e){}
+ return tela("",`${tocador(v)}<h2>${v.titulo}</h2><a class="va" href="#prog-${slug(cat(v))}">${cat(v)}</a><p style="white-space:pre-line">${v.desc||""}</p>${ADM?adm("VID",v.id):""}`+fila("A seguir",novos().filter(x=>x.id!==id&&cat(x)===cat(v)).map(poster).join("")))}
+Object.assign(R,{play:vPlay,prog:vProg,ver:b=>vVer(+b)});
 const pos=e=>parseFloat(String(e.pos||"").replace(",","."))||9999;
 let RT=[],TM=0;
-const rotaH=y=>{const l=RT.filter(e=>+e.ano<=y);return `<h3 style="margin:8px 0">${y}: ${l.length} estaç${l.length===1?"ão":"ões"}</h3>`+l.map(e=>`<div style="border-left:6px solid var(--acc);padding:8px 0 8px 14px;margin-left:8px">${+e.ano===y?"<b>● ":"○ "}${e.nome} (${e.ano})${+e.ano===y?" · nova</b>":""}</div>`).join("")};
+const rotaH=y=>{const l=RT.filter(e=>+e.ano<=y);return `<h3 style="margin:8px 0">${y}: ${l.length} estaç${l.length===1?"ão":"ões"}</h3>`+l.map(e=>`<div class="est${+e.ano===y?" nova":""}">${e.nome} (${e.ano})${+e.ano===y?" · nova":""}</div>`).join("")};
 function rota(es){clearInterval(TM);RT=es.filter(e=>+e.ano);if(!RT.length)return"";const ys=RT.map(e=>+e.ano),a=Math.min(...ys),b=Math.max(...ys);
  return head("Trajeto ano a ano",`<button class="btn p sm" data-do="play">Animar</button>`)+`<input id="ano" type="range" aria-label="Ano" min="${a}" max="${b}" value="${b}" data-in="ano"><div id="rota">${rotaH(b)}</div>`}
 INP.ano=el=>{$("#rota").innerHTML=rotaH(+el.value)};
@@ -818,7 +926,7 @@ function vEsportes(){const m=ST.sp||"",k=ST.uf||"",cs=COMP.filter(c=>!m||String(
  const grid=l=>l.length?`<div class="lst c2">${l.map(c=>card(c.nome,c.pais||c.conf||c.uf||"","#comp-"+c.id)).join("")}</div>`:`<p class="mut">Nada cadastrado.</p>`;
  const by=(n,f)=>{const l=cs.filter(c=>has(c,n)),g=[...new Set(l.map(c=>c[f]||"Outros"))].sort();return head(n==="Nacional"?"Nacionais":"Continental")+(g.map(v=>`<h3>${v}</h3>`+grid(l.filter(c=>(c[f]||"Outros")===v))).join("")||grid([]))};
  const am=[...AMI].sort((a,b)=>String(b.d).localeCompare(String(a.d)));
- return app("Tela Esporte",head("Amistosos",ADM?add("AMI","+ Amistoso"):"")+(am.map(x=>`<div class="card" style="margin-bottom:8px"><b>${x.a} ${x.placar||"x"} ${x.b}</b><p class="mut">${shortD(x.d)} · ${nomeEE(+x.ee)||"Emissora não informada"}</p>${ADM?adm("AMI",x.id):""}</div>`).join("")||`<p class="mut">Nenhum amistoso cadastrado.</p>`)
+ return app("Tela Esporte",head("Amistosos",ADM?add("AMI","+ Amistoso"):"")+(am.map(x=>`<div class="jg"><small>${shortD(x.d)}</small><div><b>${x.a}</b><b>${x.b}</b>${ADM?adm("AMI",x.id):""}</div><div style="text-align:right"><b>${x.placar||"–"}</b><small>${nomeEE(+x.ee)||"Sem emissora"}</small></div></div>`).join("")||`<p class="mut">Nenhum amistoso cadastrado.</p>`)
  +head("Esportes")+chs("sp",[["","Geral"],...MOD.map(x=>[x.id,x.nome])],m)
  +head("Estaduais")+chs("uf",Object.keys(UFS).sort().map(u=>[u,u]),k)+grid(cs.filter(c=>has(c,"Estadual")&&(!k||String(c.uf).toUpperCase()===k)))
  +head("Regionais")+grid(cs.filter(c=>has(c,"Regional")))+by("Nacional","pais")
@@ -834,9 +942,13 @@ ACT.pedir=async()=>{const u=$("#pu").value.trim(),c=$("#pc").value.trim();if(!u|
 const vPede0=vPede;
 Object.assign(R,{cronolist:()=>vCronolist().replace(/<main class="wrap">/,'<main class="wrap">'+head("Cronolist")),hajatempo:vHaja,pede:()=>vPede0().replace('<div class="pc">',`<div class="card mt"><h3>Qual cronologia você quer?</h3><input id="pc" maxlength="120" placeholder="Ex.: Vinhetas do Jornal Hoje"><p>Seu @ do YouTube (será público)</p><input id="pu" maxlength="40" placeholder="@seucanal"><p><button class="btn p" data-do="pedir">Enviar pedido</button></p></div><div class="pc">`)});
 
+const GX={urna:["Urna Brasil","Eleições, candidatos eleitos e partidos"],trilhos:["InfoTrilhos","Linhas, estações e operadoras"],esporte:["Tela Esporte","Jogos, competições e onde passou"]};
+const APPG={prog:"play",play:"play",ver:"play",eleicoes:"urna",evpartidos:"urna",pnum:"urna",trens:"trilhos",linha:"trilhos",oper:"trilhos",esportes:"esporte",mod:"esporte",comp:"esporte",midia:"esporte",futebol:"esporte"};
+Object.assign(GX,{"praca": ["InfoPraça", "A notícia de cada praça"], "estadual": ["Meu Estadual", "Quem transmite em cada estado"], "pede": ["Pede Aqui", "Qual cronologia vamos fazer?"], "prog": ["Programação", "O que passa nos canais Novark"], "haja": ["Haja Tempo", "Vinhetas e quanto tempo duraram"], "news": ["ComNews", "Jornal do Novark.Com"], "cesp": ["ComEsporte", "O esporte e a FFI"], "snc": ["SNC", "Sistema Novark de Comunicação"], "gtv": ["Grand TV", "Pacotes e guia de canais"]});Object.assign(APPG,{"pracas": "praca", "prem": "praca", "pf": "praca", "jn": "praca", "estaduais": "estadual", "pede": "pede", "programacao": "prog", "novark": "prog", "hajatempo": "haja", "comnews": "news", "comesporte": "cesp", "snc": "snc", "grandtv": "gtv", "cronopedia": "wiki", "wikibusca": "wiki", "wiki": "wiki", "wikicat": "wiki", "wikihist": "wiki", "wikirev": "wiki", "wikinovo": "wiki", "wikialeatorio": "wiki", "inpi": "wiki", "marca": "wiki"});
 function draw(keep){const h=location.hash.slice(1)||(WIKIHOST?"cronopedia":"inicio"),i=h.indexOf("-"),a=i<0?h:h.slice(0,i),b=i<0?"":h.slice(i+1),y=scrollY;
  
- $("#app").innerHTML=(R[a]||vHome)(b);
+ const g=APPG[a]||"";document.body.dataset.app=g;
+ $("#app").innerHTML=(R[a]||vHome)(b).replace('<main class="wrap">','<main class="wrap">'+(GX[g]?`<div class="gx gx-${g}">${GX[g][0]}<small>${GX[g][1]}</small></div>`:""));
  if($("#res"))drawList(b);if($("#rc"))drawCron();if($("#rp"))drawPracas();if($("#rb"))drawBusca();if($("#ra"))drawAdmin();if($("#rap"))drawAP();if($("#rws"))drawWS();if($("#rin"))drawInpi();if($("#rpd"))drawPede();{const t=document.querySelector("main h1");document.title=(t?t.textContent+" · ":"")+"Novark.Com"}
  scrollTo(0,keep?y:0)}
 try{const t=localStorage.getItem("cl_th");if(t&&t!=="auto"){ST.th=t;document.documentElement.dataset.theme=t}}catch(e){}
